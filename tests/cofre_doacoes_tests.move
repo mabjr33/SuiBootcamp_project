@@ -25,8 +25,8 @@ module cofre_doacoes::cofre_doacoes_tests {
             organizador,
             string::utf8(b"Campanha teste"),
             string::utf8(b"Descricao"),
-            1_000,   // meta
-            10_000,  // deadline no futuro
+            1_000,   
+            10_000, 
             &relogio,
             &mut ctx
         );
@@ -50,13 +50,13 @@ module cofre_doacoes::cofre_doacoes_tests {
         // 600 + 600 = 1_200
         assert!(total == 1_200, 1);
 
-        // meta era 1_000, então deve estar concluída
+        // meta era 1000, então deve estar concluída
         assert!(
             cofre_doacoes::get_status(&camp) == cofre_doacoes::status_concluida(),
             2
         );
 
-        // retorna os recursos para não "morrerem" no fim da função
+        // retorna os recursos para não morrerem no fim da função
         (camp, relogio)
     }
 
@@ -75,7 +75,7 @@ module cofre_doacoes::cofre_doacoes_tests {
             string::utf8(b"Campanha que vai expirar"),
             string::utf8(b"Descricao"),
             1_000,
-            2_000,   // deadline perto
+            2_000, 
             &relogio,
             &mut ctx
         );

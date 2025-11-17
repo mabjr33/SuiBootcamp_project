@@ -1,20 +1,44 @@
 # Cofre de Doações em Sui
-Aplicação criada para o bootcamp da Sui Foundation.
 
-## Visão geral
-Este projeto implementa um contrato em Move na Sui que permite:
+Um contrato inteligente escrito em Move para a blockchain Sui, criado para o bootcamp da Sui Foundation.
 
-• Criar campanhas de doação com título, descrição, meta em SUI e prazo
-• Receber doações em SUI em um objeto de campanha compartilhado
-• Manter transparência por meio de eventos on chain
-• Permitir que apenas o organizador saque os valores quando a campanha for concluída ou expirar
+## Visão Geral
 
-## Estrutura
-• `Move.toml` configuração do pacote
-• `sources/cofre_doacoes.move` módulo principal com o contrato
-• `tests` testes em Move (a serem adicionados)
+O Cofre de Doações em Sui é um contrato que permite criar campanhas de doação on chain, receber contribuições em SUI e controlar o saque dos valores apenas pelo organizador, com transparência por meio de eventos registrados na rede.
 
-## Próximos passos
-• Adicionar testes em Move para as funções principais
-• Construir um frontend simples para listar campanhas e enviar doações
-• Documentar o fluxo de uso com exemplos de chamada via Sui CLI ou SDK
+## Funcionalidades
+
+- Criar campanhas de doação com título, descrição, meta em SUI e prazo
+- Receber doações em SUI em um objeto de campanha compartilhado
+- Registrar eventos on chain para criação, doações e encerramento das campanhas
+- Permitir que apenas o organizador saque os fundos quando a campanha for concluída ou expirar
+
+## Começando
+
+### Pré-requisitos
+
+- Sui CLI instalado
+- Ferramentas Move configuradas
+
+### Construindo
+
+    sui move build
+
+### Testando
+
+    sui move test
+
+### Publicando
+
+Para publicar na rede Sui escolhida (testnet ou mainnet):
+
+    sui client publish --gas-budget 100000000
+
+## Autor
+
+Marcelo Andrade Barbosa Junior
+
+## Licença
+
+Este projeto é de código aberto.
+

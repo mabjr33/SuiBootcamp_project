@@ -52,7 +52,7 @@ module cofre_doacoes::cofre_doacoes {
     /// Evento quando a campanha é encerrada e os valores são liberados
     public struct CampanhaEncerrada has copy, drop, store {
         campanha_id: object::ID,
-        motivo_status: u8,   // 1 concluída, 2 expirada
+        motivo_status: u8, 
         total_final: u64,
     }
 
